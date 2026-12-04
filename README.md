@@ -37,15 +37,15 @@ data      geospatial raster pipelines in Python
 ```text
 $ ls ~/stack/*
 production experience
-  web     PHP 8 · Laravel · Livewire · Filament · Alpine.js · Tailwind · TypeScript
-  data    MySQL · Redis · Horizon queues
-  ops     Linux · Docker · Cloudflare · multi-server fleets
+  web     PHP 8 · Laravel · Livewire · JavaScript
+  data    MySQL · Redis · job queues
+  ops     Linux · Cloudflare · multi-server fleets
 
 current focus
-  ai      Claude Code · agent orchestration · LLM APIs · LLM evals
+  ai      agent orchestration · LLM APIs · LLM evals
   3d      Unreal Engine 5 · C++ · Python editor scripting · HLSL
-          Cesium · WebGL / WebGPU · three.js
-  geo     Python · NumPy · SciPy · rasterio · pyproj · ffmpeg
+          Cesium · WebGL · three.js
+  geo     Python · NumPy · SciPy · rasterio · pyproj
 ```
 
 <div align="center">
