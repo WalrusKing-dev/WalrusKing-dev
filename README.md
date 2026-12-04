@@ -25,7 +25,6 @@ hiring    not looking · open to interesting conversations
 $ ls ~/work
 fleet     multi-tenant Laravel platform · client sites in long-term support
           deploy · monitoring · payments · alerting
-sites     5 manufacturer sites · built and maintained end to end
 ai        multi-agent development pipeline across 3 machines
           task queue · quality gates · independent code review
 3d        Unreal Engine 5 tooling in C++ and Python · since 2026
