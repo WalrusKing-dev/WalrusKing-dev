@@ -39,7 +39,9 @@ $ ls ~/stack/*
 production experience
   web     PHP 8 · Laravel · Livewire · JavaScript
   data    MySQL · Redis · job queues
-  ops     Linux · Cloudflare · multi-server fleets
+  servers Linux · Nginx · PHP-FPM · Supervisor · systemd · OPcache
+  ops     multi-server fleets · Cloudflare · TLS · backups · fail2ban
+          health checks
 
 current focus
   ai      agent orchestration · LLM APIs · LLM evals
