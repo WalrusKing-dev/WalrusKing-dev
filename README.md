@@ -25,12 +25,12 @@ hiring    not looking · open to interesting conversations
 $ ls ~/work
 fleet     multi-tenant Laravel platform · client sites in long-term support
           deploy · monitoring · payments · alerting
-ai        multi-agent development pipeline across 3 machines
-          task queue · quality gates · independent code review
-3d        Unreal Engine 5 tooling in C++ and Python · since 2026
-          HLSL materials · Nanite · Cesium · frame-time profiling
-data      geospatial raster pipelines in Python
-          NASA · Copernicus · EUMETSAT · USGS
+ai        multi-agent development
+          orchestration · quality gates · code review
+3d        Unreal Engine 5 tooling in C++ and Python
+          materials · Nanite · Cesium · profiling
+data      geospatial data pipelines in Python
+          satellite imagery · elevation · weather
 ```
 
 ```text
@@ -44,7 +44,7 @@ production experience
 
 current focus
   ai      agent orchestration · LLM APIs · LLM evals
-  3d      Unreal Engine 5 · C++ · Python editor scripting · HLSL
+  3d      Unreal Engine 5 · C++ · Python scripting · HLSL
           Cesium · WebGL · three.js
   geo     Python · NumPy · SciPy · rasterio · pyproj
 ```
