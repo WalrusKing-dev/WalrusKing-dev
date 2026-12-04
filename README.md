@@ -14,28 +14,39 @@ I build and run production web systems end to end — from architecture and deli
 
 ---
 
-```console
+```text
 $ cat status.txt
-role     senior software engineer · in production since 2010
-focus    real-time 3D · geospatial data · AI-agent engineering
-hiring   not looking · open to interesting conversations
+role      senior software engineer · in production since 2010
+focus     real-time 3D · geospatial data · AI-agent engineering
+hiring    not looking · open to interesting conversations
 ```
 
-### Work
+```text
+$ ls ~/work
+fleet     multi-tenant Laravel platform · client sites in long-term support
+          deploy · monitoring · payments · alerting
+sites     5 manufacturer sites · built and maintained end to end
+ai        multi-agent development pipeline across 3 machines
+          task queue · quality gates · independent code review
+3d        Unreal Engine 5 tooling in C++ and Python · since 2026
+          HLSL materials · Nanite · Cesium · frame-time profiling
+data      geospatial raster pipelines in Python
+          NASA · Copernicus · EUMETSAT · USGS
+```
 
-- **fleet** — multi-tenant Laravel platform · ~100 production sites: deploy, monitoring, payments, alerting, support
-- **sites** — 5 manufacturer sites, built and maintained end to end
-- **ai** — multi-agent development pipeline across 3 machines: task queue, quality gates, independent code review
-- **3d** — Unreal Engine 5 tooling in C++ and Python, since 2026: HLSL materials, Nanite, Cesium, frame-time profiling
-- **data** — geospatial raster pipelines in Python: NASA, Copernicus, EUMETSAT, USGS
+```text
+$ ls ~/stack/*
+production experience
+  web     PHP 8 · Laravel · Livewire · Filament · Alpine.js · Tailwind · TypeScript
+  data    MySQL · Redis · Horizon queues
+  ops     Linux · Docker · Cloudflare · multi-server fleets
 
-### Stack
-
-| Production experience | Current focus |
-|---|---|
-| **web** · PHP 8, Laravel, Livewire, Filament, Alpine.js, Tailwind, TypeScript | **ai** · Claude Code, agent orchestration, LLM APIs, LLM evals |
-| **data** · MySQL, Redis, Horizon queues | **3d** · Unreal Engine 5, C++, Python editor scripting, HLSL, Cesium, WebGL / WebGPU, three.js |
-| **ops** · Linux, Docker, Cloudflare, multi-server fleets | **geo** · Python, NumPy, SciPy, rasterio, pyproj, ffmpeg |
+current focus
+  ai      Claude Code · agent orchestration · LLM APIs · LLM evals
+  3d      Unreal Engine 5 · C++ · Python editor scripting · HLSL
+          Cesium · WebGL / WebGPU · three.js
+  geo     Python · NumPy · SciPy · rasterio · pyproj · ffmpeg
+```
 
 <div align="center">
 <sub>Dive deep. Ship fast.</sub>
